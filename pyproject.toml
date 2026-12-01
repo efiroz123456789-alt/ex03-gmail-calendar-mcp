@@ -1,0 +1,16 @@
+[project]
+name = "gmail-calendar-mcp"
+version = "1.0.0"
+description = "MCP server (stdio) that creates Gmail drafts and Google Calendar events - no send, no delete"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=1.9,<2",  # FastMCP API used in class (v2 renamed it)
+    "google-api-python-client>=2.100",
+    "google-auth>=2.20",
+    "google-auth-oauthlib>=1.2",  # authorize.py only (one-time sign-in)
+    "tzdata>=2024.1",  # time zone data for Windows (Asia/Jerusalem)
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]

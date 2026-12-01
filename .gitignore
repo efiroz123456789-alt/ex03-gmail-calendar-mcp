@@ -1,0 +1,15 @@
+# Secrets - they live ONLY in the private folder (GOOGLE_PRIVATE_DIR)
+token.json
+client_secret*.json
+credentials.json
+.env
+*.pem
+
+# Local agent config may contain personal paths
+.agents/mcp_config.json
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
